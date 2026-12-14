@@ -5,6 +5,16 @@
   </head>
   <body>
     <ol class='main-list-items' reversed>
+      <li>show cumultive sizes in directory tree</li>
+      <pre>dust -d 1 ~/data</pre>
+      <pre>tree --du -h ~/data</pre>
+      <p>
+        <pre>ncdu ~/data</pre>
+        Mnemonic for <tt>ncdu</tt>: <i><b>NC</b>urses <b>D</b>isk <b>U</b>sage</i>
+      </p>
+      <li>compare two directory trees recursively</li>
+      <pre>rsync -acni /dir-a /dir-b</pre>
+      This is a nice alternative to <tt>diff -qr --no-derefernce</tt>
       <li>show parent processes of the current process</li>
       <pre>$ pstree -s $$</pre>
       <li>burn and test Audio CDs using *.mp3 files as input </li>
